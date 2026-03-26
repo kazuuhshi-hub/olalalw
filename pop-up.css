@@ -1,0 +1,130 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+.pop-up-wrapper{
+    position: fixed;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.451);
+    content: '';
+    opacity: 0;
+    pointer-events: none;
+}
+
+.pop-up-wrapper.show{
+    pointer-events: auto;
+    opacity: 1;
+}
+
+.pop-up-container.show{
+    animation: 1s popup ease-in;
+}
+.pop-up-container{
+    background-color: #23163a;
+    color: white;
+    padding: 20px;
+    width: 60%;
+    border-radius: 10px;
+    height: 70vh;
+    display: flex;
+    gap: 20px;
+    
+}
+
+@keyframes popup{
+    from{
+        opacity: 0;
+        scale: 0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}
+.pop-up-container h4{
+    margin: 10px;
+    font-weight: 500;
+}
+
+.choose-img img{
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+.choose-img img:hover{
+    scale: 1.1;
+    box-shadow: 1px 1px 10px rgba(50, 50, 79, 0.466);
+}
+.top-right-popup{
+    margin-top: 30px;
+    display: flex;
+    gap: 220px;
+}
+.top-right-popup button{
+    border: none;
+    background: none;
+    color: rgb(172, 172, 172);
+    font-weight: 700;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.top-right-popup p{
+    font-size: 12px;
+    background-color: rgb(98, 98, 129);
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+.name-popup{
+    margin-top: 20px;
+}
+.name-popup p{
+    font-size: 14px;
+    margin-top: 30px;
+    color: gainsboro;
+}
+.technologies-popup{
+    margin-top: 120px;
+}
+.tech-pop-container button{
+    padding: 5px 10px;
+    border-radius: 30px;
+    background-color:  rgb(138, 138, 176);
+    border: none;
+    color: white;
+}
+.button-popup{
+    text-align: center;
+    margin-top: 10px;
+}
+.button-popup button{
+    width: 100%;
+    height: 45px;
+    margin: 5px 0;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    background: black;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.button-popup button:hover{
+    background: rgb(22, 22, 22);
+}
+#VISIT{
+    background: linear-gradient(45deg , #a8aeff, #5562ac);
+    color: black;
+}
+#VISIT:hover{
+    background: linear-gradient(45deg , #888ccc, #394270);
+}
